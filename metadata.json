@@ -1,0 +1,6 @@
+{
+  "name": "Rubik's Cube",
+  "description": "A fully functional 3D Rubik's Cube with swipe controls for mobile and desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
